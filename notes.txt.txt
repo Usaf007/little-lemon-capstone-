@@ -1,0 +1,15 @@
+Superuser:
+Username: admin
+Password: admin123
+
+Manager:
+Username: manager1
+Password: usaf12345678
+
+Delivery Crew:
+Username: delivery1
+Password: tcs12345678
+
+Customer:
+Username: customer1
+Password: khan12345678
